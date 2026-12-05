@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q GTA5ModEditor-fixed10.zip -d proj
+      - run: unzip -q GTA5ModEditor-fixed13.zip -d proj
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
